@@ -3,12 +3,13 @@
 Copy-ready posts for X, Facebook, Google Business Profile, or text messages.
 **Do not auto-post.** Review and paste manually.
 
-> Intended home: `BelichickGillisMusk/norcal-squarespace-updates` (`social-snippets.md` at repo root).
-> This agent run was attached to `knowledge-catalog` and could not push to the NorCal site repo, so the file is committed here for handoff.
+Brand: **NorCal CARB Mobile** only (`norcalcarbmobile.com`). These drafts are for NorCal CARB Mobile blog posts — not San Diego / sibling brands.
+
+Intended repo path: `BelichickGillisMusk/norcal-squarespace-updates` → `social-snippets.md`.
 
 Rules followed: no compliance guarantees, no CARB affiliation claims, no “guaranteed pass,” no hashtags unless natural, local/practical tone, city or service area when relevant, one clear CTA, page URL included.
 
-Generated for blog posts touched in the recent NorCal template/identity lock pass (PR #62 on `norcal-squarespace-updates`) and related content edits.
+Source posts: NorCal Clean Truck Check blogs touched in the recent template/identity lock pass (PR #62 on `norcal-squarespace-updates`).
 
 ---
 
