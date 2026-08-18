@@ -1,0 +1,47 @@
+{
+  "version": "2026-08-18.1",
+  "owner": "NorCal CARB Mobile LLC",
+  "requiredPhoneDisplay": "916-890-4427",
+  "requiredPhoneSchema": "+1-916-890-4427",
+  "requiredPhoneHref": "tel:+19168904427",
+  "protectedFiles": {
+    "site/index.html": "483df8eebc40f639e00b0baa93c391017f9744502ade443378246e901adb6ff0",
+    "site/assets/styles.css": "057c470b61dec298f1b580c3e09ac4ec50efdca509309af362172f7408fb8045",
+    "site/assets/img/norcal-carb-mobile-logo-250th.png": "774fb7772bfacb03a6410a2acc21772d4dd40f016edb9769d0c89e51f42f04b2",
+    "site/assets/img/coverage-map-v2.png": "0cad54e2baad77fad0ab55a10d807cffa94c907d1dd93992a392f44bd00c455d"
+  },
+  "requiredColors": {
+    "--navy": "#141414",
+    "--navy-deep": "#0a0a0a",
+    "--navy-mid": "#2a2a2a",
+    "--red": "#b91c1c",
+    "--red-deep": "#991b1b",
+    "--bg": "#ffffff"
+  },
+  "requiredWorkerName": "norcal-squarespace-updates-gillis",
+  "requiredDomains": [
+    "norcalcarbmobile.com",
+    "www.norcalcarbmobile.com"
+  ],
+  "requiredServiceAreas": [
+    "Sacramento County",
+    "Placer County",
+    "El Dorado County",
+    "Yolo County",
+    "Yuba County",
+    "Butte County",
+    "San Joaquin County",
+    "Contra Costa County",
+    "Solano County",
+    "Napa County",
+    "Santa Clara County",
+    "Sonoma County",
+    "Alameda County",
+    "Stanislaus County",
+    "Merced County",
+    "Fresno County",
+    "Tulare County",
+    "Tuolumne County",
+    "San Diego County"
+  ]
+}
